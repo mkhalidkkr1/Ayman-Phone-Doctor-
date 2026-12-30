@@ -1,0 +1,6 @@
+{
+  "name": "Ayman Phone Doctor AI",
+  "description": "Android remote diagnostic, troubleshooting, validated ADB repair, system recovery, and AI assistant console with Wireless Debugging bridge and modular Kotlin/Jetpack Compose source suite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
